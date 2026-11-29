@@ -1,0 +1,35 @@
+{
+  "name": "Lumen",
+  "identifier": "com.lumen.source.alieroglu023-beep",
+  "subtitle": "Kişisel IPTV oynatıcı",
+  "iconURL": "https://raw.githubusercontent.com/alieroglu023-beep/lumen-releases/main/icon.png",
+  "tintColor": "7C3AED",
+  "news": [],
+  "apps": [
+    {
+      "name": "Lumen",
+      "bundleIdentifier": "com.lumen.ios",
+      "developerName": "alieroglu023-beep",
+      "subtitle": "Canlı TV, film ve diziler",
+      "localizedDescription": "Kişisel IPTV oynatıcı: canlı TV, EPG, film/dizi, kaldığın yerden devam, TV ile senkronizasyon.",
+      "iconURL": "https://raw.githubusercontent.com/alieroglu023-beep/lumen-releases/main/icon.png",
+      "tintColor": "7C3AED",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "buildVersion": "3",
+          "date": "2026-11-29T22:01:48Z",
+          "localizedDescription": "iOS: fix first-compile errors (Category ambiguity, SourceForm state, split Settings body)",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.3/Lumen-0.3.3.ipa",
+          "size": 794536,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
