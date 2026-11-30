@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.5",
+          "buildVersion": "5",
+          "date": "2026-11-30T01:47:30Z",
+          "localizedDescription": "iOS: allow http IPTV providers (ATS: ArbitraryLoadsForMedia disabled the global exception)",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.5/Lumen-0.3.5.ipa",
+          "size": 817352,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.4",
           "buildVersion": "4",
           "date": "2026-11-30T01:38:14Z",
