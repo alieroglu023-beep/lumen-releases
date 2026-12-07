@@ -1,0 +1,19 @@
+{
+  "generated_for": "Lumen in-app updates",
+  "mobile": {
+    "versionCode": 105,
+    "versionName": "0.4.5",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.5/Lumen-telefon-0.4.5.apk",
+    "sha256": "c06e36ed6f7e2ebbff21cf40f218e62fc44ba6b34c1ff9ab594c58d6460027f5",
+    "size": 2600194,
+    "notes": "android.yml: use the runner's preinstalled Android SDK (setup-android failed on licences); auto-publish on push again"
+  },
+  "tv": {
+    "versionCode": 105,
+    "versionName": "0.4.5",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.5/Lumen-TV-0.4.5.apk",
+    "sha256": "9d410f27649af29d77759cb47e297844fd9af700d31f3c6a7caafa9e83648952",
+    "size": 1329733,
+    "notes": "android.yml: use the runner's preinstalled Android SDK (setup-android failed on licences); auto-publish on push again"
+  }
+}
