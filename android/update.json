@@ -1,19 +1,19 @@
 {
   "generated_for": "Lumen in-app updates",
   "mobile": {
-    "versionCode": 106,
-    "versionName": "0.4.6",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.6/Lumen-telefon-0.4.6.apk",
-    "sha256": "386d813def6c10b082f5c23b6b4f4922da13eef046342873c216045198a8a809",
-    "size": 2600194,
-    "notes": "Oynatıcı düğmeleri TV'de daha büyük ve net; başlıklar sadeleşti."
+    "versionCode": 107,
+    "versionName": "0.4.7",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.7/Lumen-telefon-0.4.7.apk",
+    "sha256": "03efd4d7627b9ac9fc3f46395693daa11f12cd2f0a56cd2e1561a33bb82e6ebe",
+    "size": 2600198,
+    "notes": "Kumandayla sararken ilerleme çubuğu belirginleşiyor."
   },
   "tv": {
-    "versionCode": 106,
-    "versionName": "0.4.6",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.6/Lumen-TV-0.4.6.apk",
-    "sha256": "ec0868988559ce49d88588c636a7b8241f792086616fabd7238ad99eb7992145",
-    "size": 1329841,
-    "notes": "Oynatıcı düğmeleri TV'de daha büyük ve net; başlıklar sadeleşti."
+    "versionCode": 107,
+    "versionName": "0.4.7",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.7/Lumen-TV-0.4.7.apk",
+    "sha256": "72ef2486e4d321f5d6ed3930952f4d1d51a21ace98b70a060ec674a1c1269417",
+    "size": 1329745,
+    "notes": "Kumandayla sararken ilerleme çubuğu belirginleşiyor."
   }
 }
