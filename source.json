@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.12",
+          "buildVersion": "12",
+          "date": "2026-12-07T13:36:30Z",
+          "localizedDescription": "Player v2 (YouTube-style) on phone, TV and iPhone/iPad",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.12/Lumen-0.3.12.ipa",
+          "size": 48229304,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.11",
           "buildVersion": "11",
           "date": "2026-12-06T00:45:27Z",
