@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.15",
+          "buildVersion": "15",
+          "date": "2026-12-08T23:33:39Z",
+          "localizedDescription": "Oynatıcı artık uygulamanın içinde: dikey ekranda video üstte, bölümler altta. Aşağı çekince köşede küçük oynatıcı olur, gezinirken izlemeye devam edersin. Tam ekran tuşu artık oynatıcıyı kapatmıyor.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.15/Lumen-0.3.15.ipa",
+          "size": 48311238,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.14",
           "buildVersion": "14",
           "date": "2026-12-08T23:13:48Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "iOS: VLC player (TS/MKV/AC-3), live as TS, player choice in settings; fix live category bar height",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.6/Lumen-0.3.6.ipa",
           "size": 884415,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.5",
-          "buildVersion": "5",
-          "date": "2026-11-30T01:47:30Z",
-          "localizedDescription": "iOS: allow http IPTV providers (ATS: ArbitraryLoadsForMedia disabled the global exception)",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.5/Lumen-0.3.5.ipa",
-          "size": 817352,
           "minOSVersion": "17.0"
         }
       ],
