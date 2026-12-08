@@ -1,19 +1,19 @@
 {
   "generated_for": "Lumen in-app updates",
   "mobile": {
-    "versionCode": 107,
-    "versionName": "0.4.7",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.7/Lumen-telefon-0.4.7.apk",
-    "sha256": "03efd4d7627b9ac9fc3f46395693daa11f12cd2f0a56cd2e1561a33bb82e6ebe",
-    "size": 2600198,
-    "notes": "Kumandayla sararken ilerleme çubuğu belirginleşiyor."
+    "versionCode": 108,
+    "versionName": "0.4.8",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.8/Lumen-telefon-0.4.8.apk",
+    "sha256": "5098ecf6eccd82757b5f80552cff2cfa3b6ac1382c1f8d754316c686bff03026",
+    "size": 2600194,
+    "notes": "İlerleme çubuğu YouTube gibi: yüklenen kısım gri, tutunca büyür. İleri/geri atlama süresi oynatıcı ayarlarından seçilebilir (5-30 sn); çift dokunuşta her dokunuş anında atlar. Telefonda yakınlaştırma "
   },
   "tv": {
-    "versionCode": 107,
-    "versionName": "0.4.7",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.7/Lumen-TV-0.4.7.apk",
-    "sha256": "72ef2486e4d321f5d6ed3930952f4d1d51a21ace98b70a060ec674a1c1269417",
-    "size": 1329745,
-    "notes": "Kumandayla sararken ilerleme çubuğu belirginleşiyor."
+    "versionCode": 108,
+    "versionName": "0.4.8",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.8/Lumen-TV-0.4.8.apk",
+    "sha256": "6c15e77f432025392a3887d102938534e096fcfdc561718933310048c4dfd97e",
+    "size": 1331673,
+    "notes": "İlerleme çubuğu YouTube gibi: yüklenen kısım gri, tutunca büyür. İleri/geri atlama süresi oynatıcı ayarlarından seçilebilir (5-30 sn); çift dokunuşta her dokunuş anında atlar. Telefonda yakınlaştırma "
   }
 }
