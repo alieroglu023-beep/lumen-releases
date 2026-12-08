@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.14",
+          "buildVersion": "14",
+          "date": "2026-12-08T23:13:48Z",
+          "localizedDescription": "İlerleme çubuğu YouTube gibi: yüklenen kısım gri, tutunca büyür. İleri/geri atlama süresi oynatıcı ayarlarından seçilebilir (5-30 sn); çift dokunuşta her dokunuş anında atlar. Telefonda yakınlaştırma ve dikey ekran düzeltildi.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.14/Lumen-0.3.14.ipa",
+          "size": 48248610,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.13",
           "buildVersion": "13",
           "date": "2026-12-07T17:23:42Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "iOS: allow http IPTV providers (ATS: ArbitraryLoadsForMedia disabled the global exception)",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.5/Lumen-0.3.5.ipa",
           "size": 817352,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.4",
-          "buildVersion": "4",
-          "date": "2026-11-30T01:38:14Z",
-          "localizedDescription": "iOS: bundle version = build number (SideStore update check); new violet app icon",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.4/Lumen-0.3.4.ipa",
-          "size": 817373,
           "minOSVersion": "17.0"
         }
       ],
