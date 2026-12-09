@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.25",
+          "buildVersion": "25",
+          "date": "2026-12-09T01:37:22Z",
+          "localizedDescription": "Video motoru VLC 4'e geçti: 2x için basılı tutunca ses artık hiçbir formatta kesilmemeli. Bir sorun görürsen yaz, eski motora tek adımda dönebilirim.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.25/Lumen-0.3.25.ipa",
+          "size": 21350801,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.23",
           "buildVersion": "23",
           "date": "2026-12-09T01:24:02Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "İlerleme çubuğu YouTube gibi: yüklenen kısım gri, tutunca büyür. İleri/geri atlama süresi oynatıcı ayarlarından seçilebilir (5-30 sn); çift dokunuşta her dokunuş anında atlar. Telefonda yakınlaştırma ve dikey ekran düzeltildi.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.14/Lumen-0.3.14.ipa",
           "size": 48248610,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.13",
-          "buildVersion": "13",
-          "date": "2026-12-07T17:23:42Z",
-          "localizedDescription": "Oynatıcı düğmeleri TV'de daha büyük ve net; başlıklar sadeleşti.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.13/Lumen-0.3.13.ipa",
-          "size": 48229305,
           "minOSVersion": "17.0"
         }
       ],
