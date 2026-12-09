@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.26",
+          "buildVersion": "26",
+          "date": "2026-12-09T10:39:13Z",
+          "localizedDescription": "2x geçişinde sesteki kayma giderildi. Küçük oynatıcı parmakla atınca YouTube gibi akıcı şekilde uçup kapanıyor.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.26/Lumen-0.3.26.ipa",
+          "size": 21356313,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.25",
           "buildVersion": "25",
           "date": "2026-12-09T01:37:22Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Oynatıcı artık uygulamanın içinde: dikey ekranda video üstte, bölümler altta. Aşağı çekince köşede küçük oynatıcı olur, gezinirken izlemeye devam edersin. Tam ekran tuşu artık oynatıcıyı kapatmıyor.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.15/Lumen-0.3.15.ipa",
           "size": 48311238,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.14",
-          "buildVersion": "14",
-          "date": "2026-12-08T23:13:48Z",
-          "localizedDescription": "İlerleme çubuğu YouTube gibi: yüklenen kısım gri, tutunca büyür. İleri/geri atlama süresi oynatıcı ayarlarından seçilebilir (5-30 sn); çift dokunuşta her dokunuş anında atlar. Telefonda yakınlaştırma ve dikey ekran düzeltildi.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.14/Lumen-0.3.14.ipa",
-          "size": 48248610,
           "minOSVersion": "17.0"
         }
       ],
