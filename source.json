@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.23",
+          "buildVersion": "23",
+          "date": "2026-12-09T01:24:02Z",
+          "localizedDescription": "Çift dokunarak ileri/geri sararken ses kesilmesi düzeltildi.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.23/Lumen-0.3.23.ipa",
+          "size": 48623801,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.22",
           "buildVersion": "22",
           "date": "2026-12-09T01:23:12Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Oynatıcı düğmeleri TV'de daha büyük ve net; başlıklar sadeleşti.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.13/Lumen-0.3.13.ipa",
           "size": 48229305,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.12",
-          "buildVersion": "12",
-          "date": "2026-12-07T13:36:30Z",
-          "localizedDescription": "Player v2 (YouTube-style) on phone, TV and iPhone/iPad",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.12/Lumen-0.3.12.ipa",
-          "size": 48229304,
           "minOSVersion": "17.0"
         }
       ],
