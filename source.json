@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.22",
+          "buildVersion": "22",
+          "date": "2026-12-09T01:23:12Z",
+          "localizedDescription": "Kilit ekranından ve kulaklıktan oynat/duraklat/ileri sar. Bölüm biterken \"Sonraki bölüm\" kartı çıkar, istersen iptal edersin.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.22/Lumen-0.3.22.ipa",
+          "size": 48622977,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.20",
           "buildVersion": "20",
           "date": "2026-12-09T01:19:27Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Player v2 (YouTube-style) on phone, TV and iPhone/iPad",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.12/Lumen-0.3.12.ipa",
           "size": 48229304,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.11",
-          "buildVersion": "11",
-          "date": "2026-12-06T00:45:27Z",
-          "localizedDescription": "Live sport: real cushion for raw TS (start 2.5 s / rebuffer 5 s default, Maç modu 5/8 s), instant first reconnect, stall watchdog scaled to rebuffer, M3U HLS live URLs played as TS; iOS live cache setting (Maç modu 6 s)",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.11/Lumen-0.3.11.ipa",
-          "size": 48143849,
           "minOSVersion": "17.0"
         }
       ],
