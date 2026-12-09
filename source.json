@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.17",
+          "buildVersion": "17",
+          "date": "2026-12-09T00:18:26Z",
+          "localizedDescription": "Filmlerin çoğunda 2x artık sesi hiç kesmiyor. Oynatıcı yumuşak açılıp kapanıyor; küçük oynatıcıyı aşağı kaydırınca kapanır. Tam ekranda aşağı kaydırınca dikeye döner.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.17/Lumen-0.3.17.ipa",
+          "size": 48335769,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.16",
           "buildVersion": "16",
           "date": "2026-12-09T00:03:32Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "iOS downloads: container sniffing instead of AVAsset.isPlayable (MKV episodes were rejected), clear HTTP error messages",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.8/Lumen-0.3.8.ipa",
           "size": 48050004,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.7",
-          "buildVersion": "7",
-          "date": "2026-11-30T02:02:33Z",
-          "localizedDescription": "iOS: embed VLCKit (dynamic), Downloads in tab bar + Favorites on Home, live header scrolls away, subtitle style settings with preview",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.7/Lumen-0.3.7.ipa",
-          "size": 48051812,
           "minOSVersion": "17.0"
         }
       ],
