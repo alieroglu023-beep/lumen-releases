@@ -1,19 +1,19 @@
 {
   "generated_for": "Lumen in-app updates",
   "mobile": {
-    "versionCode": 110,
-    "versionName": "0.4.10",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.10/Lumen-telefon-0.4.10.apk",
-    "sha256": "28cdf1b736d5b9d51a37d41dd148c97c8f8f3d79a84823b4ca1c3abf762747b8",
+    "versionCode": 111,
+    "versionName": "0.4.11",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.11/Lumen-telefon-0.4.11.apk",
+    "sha256": "843fffe5c4ffc80f1a8da5d55ed13c77585c34951d5aabaee3a18159ce3900a4",
     "size": 2600198,
     "notes": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri."
   },
   "tv": {
-    "versionCode": 110,
-    "versionName": "0.4.10",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.10/Lumen-TV-0.4.10.apk",
-    "sha256": "ba4feea813b6ad99462157554a004c128add7ddf5c908d9836f808b022233a0c",
-    "size": 1367044,
+    "versionCode": 111,
+    "versionName": "0.4.11",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.11/Lumen-TV-0.4.11.apk",
+    "sha256": "3c99324f0b5a5127241203fa4a9d827204e28b91284449fe3c0e207157b99948",
+    "size": 1367092,
     "notes": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri."
   }
 }
