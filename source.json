@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.30",
+          "buildVersion": "30",
+          "date": "2026-12-20T18:48:23Z",
+          "localizedDescription": "Kaldığın yerden devam artık eski konumu silmiyor, ana sayfa \"yükleniyor\"da takılmıyor, indirilenler düzeltildi.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.30/Lumen-0.3.30.ipa",
+          "size": 21621302,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.29",
           "buildVersion": "29",
           "date": "2026-12-09T11:07:50Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Filmlerin çoğunda 2x artık sesi hiç kesmiyor. Oynatıcı yumuşak açılıp kapanıyor; küçük oynatıcıyı aşağı kaydırınca kapanır. Tam ekranda aşağı kaydırınca dikeye döner.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.17/Lumen-0.3.17.ipa",
           "size": 48335769,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.16",
-          "buildVersion": "16",
-          "date": "2026-12-09T00:03:32Z",
-          "localizedDescription": "2x için basılı tutunca sesin kesildiği an kısaltıldı.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.16/Lumen-0.3.16.ipa",
-          "size": 48310880,
           "minOSVersion": "17.0"
         }
       ],
