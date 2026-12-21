@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.31",
+          "buildVersion": "31",
+          "date": "2026-12-21T01:46:20Z",
+          "localizedDescription": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.31/Lumen-0.3.31.ipa",
+          "size": 21823471,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.30",
           "buildVersion": "30",
           "date": "2026-12-20T18:48:23Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Uygulama daha akıcı ve derli toplu: kartlar dokununca tepki veriyor, görseller yumuşak beliriyor, küçük oynatıcı artık içeriğin üstünü kapatmıyor. \"İzlemeye devam et\"te basılı tutup listeden kaldırabilirsin.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.18/Lumen-0.3.18.ipa",
           "size": 48358258,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.17",
-          "buildVersion": "17",
-          "date": "2026-12-09T00:18:26Z",
-          "localizedDescription": "Filmlerin çoğunda 2x artık sesi hiç kesmiyor. Oynatıcı yumuşak açılıp kapanıyor; küçük oynatıcıyı aşağı kaydırınca kapanır. Tam ekranda aşağı kaydırınca dikeye döner.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.17/Lumen-0.3.17.ipa",
-          "size": 48335769,
           "minOSVersion": "17.0"
         }
       ],
