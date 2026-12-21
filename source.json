@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.34",
+          "buildVersion": "34",
+          "date": "2026-12-21T02:37:20Z",
+          "localizedDescription": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.34/Lumen-0.3.34.ipa",
+          "size": 35133858,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.33",
           "buildVersion": "33",
           "date": "2026-12-21T02:23:16Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Kilit ekranından ve kulaklıktan oynat/duraklat/ileri sar. Bölüm biterken \"Sonraki bölüm\" kartı çıkar, istersen iptal edersin.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.22/Lumen-0.3.22.ipa",
           "size": 48622977,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.20",
-          "buildVersion": "20",
-          "date": "2026-12-09T01:19:27Z",
-          "localizedDescription": "Yeni görünüm: sinema siyahı ve sıcak kehribar rengi, yeni simge ve açılış animasyonu. İleri sararken çıkan anlık yüklenme işareti kaldırıldı.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.20/Lumen-0.3.20.ipa",
-          "size": 48602607,
           "minOSVersion": "17.0"
         }
       ],
