@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.38",
+          "buildVersion": "38",
+          "date": "2026-12-24T23:15:20Z",
+          "localizedDescription": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.38/Lumen-0.3.38.ipa",
+          "size": 37654624,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.34",
           "buildVersion": "34",
           "date": "2026-12-21T02:37:20Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Çift dokunarak ileri/geri sararken ses kesilmesi düzeltildi.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.23/Lumen-0.3.23.ipa",
           "size": 48623801,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.22",
-          "buildVersion": "22",
-          "date": "2026-12-09T01:23:12Z",
-          "localizedDescription": "Kilit ekranından ve kulaklıktan oynat/duraklat/ileri sar. Bölüm biterken \"Sonraki bölüm\" kartı çıkar, istersen iptal edersin.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.22/Lumen-0.3.22.ipa",
-          "size": 48622977,
           "minOSVersion": "17.0"
         }
       ],
