@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.43",
+          "buildVersion": "43",
+          "date": "2026-12-25T13:20:29Z",
+          "localizedDescription": "Televizyonda kareyi telefonunla okut, listen hiçbir şey yazmadan oraya geçsin. Lumen Kanalları açılmayan filmi atlayıp sıradakini oynatır.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.43/Lumen-0.3.43.ipa",
+          "size": 58249309,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.42",
           "buildVersion": "42",
           "date": "2026-12-25T12:36:41Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Kaldığın yerden devam artık eski konumu silmiyor, ana sayfa \"yükleniyor\"da takılmıyor, indirilenler düzeltildi.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.30/Lumen-0.3.30.ipa",
           "size": 21621302,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.29",
-          "buildVersion": "29",
-          "date": "2026-12-09T11:07:50Z",
-          "localizedDescription": "Yepyeni arayüz: Netflix tarzı ana sayfa (Diziler/Filmler/Kategoriler), \"Yeni\" ve \"Lumen'im\" sekmeleri, yeni film/dizi sayfası, en yüksek puanlı 10, Listem, son aramalar. Oynatıcıda Resim içinde Resim ve AirPlay. Afişler artık önbellekte, kaydırma akıcı.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.29/Lumen-0.3.29.ipa",
-          "size": 21608922,
           "minOSVersion": "17.0"
         }
       ],
