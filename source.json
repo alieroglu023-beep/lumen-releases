@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.42",
+          "buildVersion": "42",
+          "date": "2026-12-25T12:36:41Z",
+          "localizedDescription": "Yeni kâğıt dünya: başını çeviren karakterler, ışıkları yanan İstanbul, Top 10 rakamları, kum saatleri ve kanal kapakları. Açılış filmi de yenilendi.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.42/Lumen-0.3.42.ipa",
+          "size": 58172150,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.40",
           "buildVersion": "40",
           "date": "2026-12-25T06:12:56Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Yepyeni arayüz: Netflix tarzı ana sayfa (Diziler/Filmler/Kategoriler), \"Yeni\" ve \"Lumen'im\" sekmeleri, yeni film/dizi sayfası, en yüksek puanlı 10, Listem, son aramalar. Oynatıcıda Resim içinde Resim ve AirPlay. Afişler artık önbellekte, kaydırma akıcı.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.29/Lumen-0.3.29.ipa",
           "size": 21608922,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.26",
-          "buildVersion": "26",
-          "date": "2026-12-09T10:39:13Z",
-          "localizedDescription": "2x geçişinde sesteki kayma giderildi. Küçük oynatıcı parmakla atınca YouTube gibi akıcı şekilde uçup kapanıyor.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.26/Lumen-0.3.26.ipa",
-          "size": 21356313,
           "minOSVersion": "17.0"
         }
       ],
