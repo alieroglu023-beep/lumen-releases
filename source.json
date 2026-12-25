@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.40",
+          "buildVersion": "40",
+          "date": "2026-12-25T06:12:56Z",
+          "localizedDescription": "Yeni giriş ekranı, kâğıttan katlanmış 24 profil karakteri, yenilenen profiller ve ayarlar. Televizyona telefonundan kare kod okutarak giriş yapabilirsin. iPhone ana sayfasında kaybolabilen vitrin düzeltildi.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.40/Lumen-0.3.40.ipa",
+          "size": 37939669,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.39",
           "buildVersion": "39",
           "date": "2026-12-25T03:07:44Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "2x geçişinde sesteki kayma giderildi. Küçük oynatıcı parmakla atınca YouTube gibi akıcı şekilde uçup kapanıyor.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.26/Lumen-0.3.26.ipa",
           "size": 21356313,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.25",
-          "buildVersion": "25",
-          "date": "2026-12-09T01:37:22Z",
-          "localizedDescription": "Video motoru VLC 4'e geçti: 2x için basılı tutunca ses artık hiçbir formatta kesilmemeli. Bir sorun görürsen yaz, eski motora tek adımda dönebilirim.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.25/Lumen-0.3.25.ipa",
-          "size": 21350801,
           "minOSVersion": "17.0"
         }
       ],
