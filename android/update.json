@@ -1,19 +1,19 @@
 {
   "generated_for": "Lumen in-app updates",
   "mobile": {
-    "versionCode": 1016,
-    "versionName": "0.4.16",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.16/Lumen-telefon-0.4.16.apk",
-    "sha256": "d59027f93894b1f7c31eb2582bdf5747f662e35a2d509d8f0a333dde8565d0b4",
-    "size": 19139598,
-    "notes": "Yeni kâğıt dünya: başını çeviren karakterler, ışıkları yanan İstanbul, Top 10 rakamları, kum saatleri ve kanal kapakları. Açılış filmi de yenilendi."
+    "versionCode": 1017,
+    "versionName": "0.4.17",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.17/Lumen-telefon-0.4.17.apk",
+    "sha256": "e4d267dcf241527595103d8991d6a101e1959b65cf4bf850ffca7e795591a5f0",
+    "size": 19156354,
+    "notes": "Televizyonda kareyi telefonunla okut, listen hiçbir şey yazmadan oraya geçsin. Lumen Kanalları açılmayan filmi atlayıp sıradakini oynatır."
   },
   "tv": {
-    "versionCode": 1016,
-    "versionName": "0.4.16",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.16/Lumen-TV-0.4.16.apk",
-    "sha256": "e4245486db30c055107c9950a1aeeae87fc65acc71e247395d37ad127db9e8c3",
-    "size": 18313960,
-    "notes": "Yeni kâğıt dünya: başını çeviren karakterler, ışıkları yanan İstanbul, Top 10 rakamları, kum saatleri ve kanal kapakları. Açılış filmi de yenilendi."
+    "versionCode": 1017,
+    "versionName": "0.4.17",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.17/Lumen-TV-0.4.17.apk",
+    "sha256": "3e860297d07351ce282a574b711637ca6552bcb354ba904b3cf8f22412654128",
+    "size": 18315284,
+    "notes": "Televizyonda kareyi telefonunla okut, listen hiçbir şey yazmadan oraya geçsin. Lumen Kanalları açılmayan filmi atlayıp sıradakini oynatır."
   }
 }
