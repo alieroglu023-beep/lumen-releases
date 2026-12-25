@@ -1,19 +1,19 @@
 {
   "generated_for": "Lumen in-app updates",
   "mobile": {
-    "versionCode": 1014,
-    "versionName": "0.4.14",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.14/Lumen-telefon-0.4.14.apk",
-    "sha256": "c5e190674fc04ed318e1ee5b64b7197eb838370391f255c7b97258bb59ee9d83",
-    "size": 5586102,
-    "notes": "Yeni giriş ekranı, kâğıttan katlanmış 24 profil karakteri, yenilenen profiller ve ayarlar. Televizyona telefonundan kare kod okutarak giriş yapabilirsin. iPhone ana sayfasında kaybolabilen vitrin düze"
+    "versionCode": 1016,
+    "versionName": "0.4.16",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.16/Lumen-telefon-0.4.16.apk",
+    "sha256": "d59027f93894b1f7c31eb2582bdf5747f662e35a2d509d8f0a333dde8565d0b4",
+    "size": 19139598,
+    "notes": "Yeni kâğıt dünya: başını çeviren karakterler, ışıkları yanan İstanbul, Top 10 rakamları, kum saatleri ve kanal kapakları. Açılış filmi de yenilendi."
   },
   "tv": {
-    "versionCode": 1014,
-    "versionName": "0.4.14",
-    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.14/Lumen-TV-0.4.14.apk",
-    "sha256": "3e343c977fd8d748f474a9806698b5a83d6a37ed12f1d2f5c5714d57a4978c17",
-    "size": 4357310,
-    "notes": "Yeni giriş ekranı, kâğıttan katlanmış 24 profil karakteri, yenilenen profiller ve ayarlar. Televizyona telefonundan kare kod okutarak giriş yapabilirsin. iPhone ana sayfasında kaybolabilen vitrin düze"
+    "versionCode": 1016,
+    "versionName": "0.4.16",
+    "url": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/android-v0.4.16/Lumen-TV-0.4.16.apk",
+    "sha256": "e4245486db30c055107c9950a1aeeae87fc65acc71e247395d37ad127db9e8c3",
+    "size": 18313960,
+    "notes": "Yeni kâğıt dünya: başını çeviren karakterler, ışıkları yanan İstanbul, Top 10 rakamları, kum saatleri ve kanal kapakları. Açılış filmi de yenilendi."
   }
 }
