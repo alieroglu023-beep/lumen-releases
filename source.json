@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.3.39",
+          "buildVersion": "39",
+          "date": "2026-12-25T03:07:44Z",
+          "localizedDescription": "Yeni sürüm: iyileştirmeler ve hata düzeltmeleri.",
+          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.39/Lumen-0.3.39.ipa",
+          "size": 37701309,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.38",
           "buildVersion": "38",
           "date": "2026-12-24T23:15:20Z",
@@ -95,15 +104,6 @@
           "localizedDescription": "Video motoru VLC 4'e geçti: 2x için basılı tutunca ses artık hiçbir formatta kesilmemeli. Bir sorun görürsen yaz, eski motora tek adımda dönebilirim.",
           "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.25/Lumen-0.3.25.ipa",
           "size": 21350801,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.3.23",
-          "buildVersion": "23",
-          "date": "2026-12-09T01:24:02Z",
-          "localizedDescription": "Çift dokunarak ileri/geri sararken ses kesilmesi düzeltildi.",
-          "downloadURL": "https://github.com/alieroglu023-beep/lumen-releases/releases/download/v0.3.23/Lumen-0.3.23.ipa",
-          "size": 48623801,
           "minOSVersion": "17.0"
         }
       ],
